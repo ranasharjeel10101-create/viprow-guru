@@ -1,82 +1,82 @@
 <!DOCTYPE html>
 <html lang="en"><head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free Live Sports on Viprow, VipBox, HesGoal, OvoGoal</title>
-<meta name="description" content="Viprow, VipBox, HesGoal and OvoGoal fans find every live game here with honest start times and no signup.">
-<meta name="keywords" content="Viprow, VipBox, HesGoal, OvoGoal, Boxing Streams, 【entity-NBA¦canonical_name=NBA】 Streams, 【entity-NHL¦canonical_name=NHL】 Streams, 【entity-UFC¦canonical_name=UFC】 Streams, Soccer Streams">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watch Live Sports Free on Viprow, VipBox, HesGoal, OvoGoal</title>
+<meta name="description" content="Viprow, VipBox, HesGoal and OvoGoal list today's live games with start times and a simple Watch button.">
+<meta name="keywords" content="Viprow, VipBox, HesGoal, OvoGoal, Boxing Streams, &#78;&#66;&#65; Streams, &#78;&#72;&#76; Streams, &#85;&#70;&#67; Streams, Soccer Streams">
 <link rel="canonical" href="https://viprow.guru/">
 <meta property="og:url" content="https://viprow.guru/">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#160708;--panel:#241012;--panel2:#2e1518;--border:#4a2226;--accent2:#fbbf24;--text:#fdecec;--muted:#c99a9e;--live:#ff4757}
+:root{--bg:#150a24;--panel:#201136;--panel2:#2a1847;--border:#432a6b;--accent2:#c084fc;--text:#f3eaff;--muted:#bda8d9;--live:#ff4757}
 *{margin:0;padding:0;box-sizing:border-box}body{background:var(--bg);color:var(--text);font-family:Inter,sans-serif;padding-bottom:110px}
-header{position:sticky;top:0;z-index:100}nav{display:flex;justify-content:center;gap:14px;padding:12px 16px;flex-wrap:wrap;background:rgba(22,7,8,.94);border-bottom:2px solid var(--accent2)}
+header{position:sticky;top:0;z-index:100}nav{display:flex;justify-content:center;gap:14px;padding:12px 16px;flex-wrap:wrap;background:rgba(21,10,36,.94);border-bottom:1px solid var(--border)}
 nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:600;padding:6px 10px}nav .brand{font-weight:800;font-size:16px;color:#fff}nav .brand span{color:var(--accent2)}
-.wrap{max-width:960px;margin:0 auto;padding:28px 16px}.hero{background:linear-gradient(135deg,#4a1218,#241012);border:1px solid var(--border);border-radius:20px;padding:28px;text-align:center}
+.wrap{max-width:960px;margin:0 auto;padding:28px 16px}.hero{background:linear-gradient(135deg,#3b1d63,#201136);border:1px solid var(--border);border-radius:20px;padding:28px}
 .hero h1{font-size:24px;line-height:1.35}.hero h1 span{color:var(--accent2)}.hero p{color:var(--muted);font-size:13.5px;margin-top:12px;line-height:1.6}
-.league{margin-bottom:12px}.card{display:flex;gap:14px;background:var(--panel2);border:1px solid var(--border);border-left:5px solid var(--accent2);border-radius:12px;padding:15px 18px;cursor:pointer}
-.card .name{font-weight:700;flex:1}.count{font-size:11px;font-weight:700;color:#160708;background:var(--accent2);padding:3px 9px;border-radius:20px}
-.dropdown{display:none}.league.open .dropdown{display:block}.matches{margin:8px 4px;padding:10px;background:var(--panel);border:1px solid var(--border);border-radius:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.league{margin-bottom:12px}.card{display:flex;gap:14px;background:var(--panel2);border:1px solid var(--border);border-radius:14px;padding:15px 18px;cursor:pointer}
+.card .name{font-weight:700;flex:1}.count{font-size:11px;font-weight:700;color:var(--accent2);border:1px solid rgba(192,132,252,.4);padding:3px 9px;border-radius:20px}
+.dropdown{display:none}.league.open .dropdown{display:block}.matches{margin:8px 4px;padding:10px;background:var(--panel);border:1px solid var(--border);border-radius:14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
 .match{background:var(--panel2);border:1px solid var(--border);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
 .m-top,.m-body,.m-foot{display:flex;justify-content:space-between;align-items:center;gap:10px}.m-league{font-size:10.5px;font-weight:800;text-transform:uppercase;color:var(--muted)}
-.m-status{font-size:10px;font-weight:800;padding:3px 9px;border-radius:20px}.live{color:#fff;background:var(--live)}.up{color:var(--accent2);border:1px solid rgba(251,191,36,.4)}
+.m-status{font-size:10px;font-weight:800;padding:3px 9px;border-radius:20px}.live{color:#fff;background:var(--live)}.up{color:var(--accent2);border:1px solid rgba(192,132,252,.4)}
 .team{display:flex;gap:9px;align-items:center;flex:1;min-width:0}.team.away{flex-direction:row-reverse;text-align:right}.team img{width:28px;height:28px;object-fit:contain}.team span{font-weight:600;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vs{font-size:10px;font-weight:800;color:var(--muted);border:1px solid var(--border);padding:5px 8px;border-radius:8px}.m-time{font-size:11.5px;color:var(--muted)}
-.watch{padding:10px 26px;border-radius:30px;border:none;cursor:pointer;font-weight:800;background:linear-gradient(90deg,#f59e0b,#fbbf24);color:#160708}
+.watch{padding:9px 24px;border-radius:999px;border:none;cursor:pointer;font-weight:800;background:linear-gradient(90deg,#db2777,#9333ea);color:#fff}
 article{margin-top:34px;background:var(--panel);border:1px solid var(--border);border-radius:20px;padding:30px}article h2{color:var(--accent2);font-size:18px;margin:30px 0 12px}
-article p,article li{color:var(--muted);font-size:13.5px;line-height:1.75}article p{margin-bottom:14px}
+article p{color:var(--muted);font-size:13.5px;line-height:1.75;margin-bottom:14px}
 .faq-item{border:1px solid var(--border);border-radius:12px;margin-bottom:10px;background:var(--panel2)}.faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:15px 18px;color:var(--text);font-weight:700}
 .faq-a{display:none}.faq-item.open .faq-a{display:block}.faq-a p{padding:0 18px 15px}
 footer{margin-top:40px;border-top:1px solid var(--border);padding:26px 16px;text-align:center;color:var(--muted);font-size:12px;line-height:1.8}footer a{color:var(--muted);text-decoration:none;margin:0 8px}
 .ad-top{max-width:728px;min-height:90px;margin:16px auto;display:flex;justify-content:center;overflow:hidden}
 .ad-side{position:fixed;top:120px;width:300px;height:250px;z-index:90;display:none;overflow:hidden}.ad-side.left{left:12px}.ad-side.right{right:12px}@media(min-width:1620px){.ad-side{display:block}}
-.ad-bottom{position:fixed;left:0;right:0;bottom:0;z-index:999;display:flex;justify-content:center;background:rgba(22,7,8,.96);padding:4px 0;overflow:hidden}
+.ad-bottom{position:fixed;left:0;right:0;bottom:0;z-index:999;display:flex;justify-content:center;background:rgba(21,10,36,.97);padding:4px 0;overflow:hidden}
 </style></head><body>
-<div class="ad-side left"><script>
-atOptions = { 'key' : '75d4115c21a9dee4e2dae1b912a7fc6e', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
-</script>
-<script data-cfasync="false" src="https://czernik.org/22/75d4115c21a9dee4e2dae1b912a7fc6e"></script></div>
-<div class="ad-side right"><script>
-atOptions = { 'key' : '75d4115c21a9dee4e2dae1b912a7fc6e', 'format' : 'iframe', 'height' : 250, 'width' : 300, 'params' : {} };
-</script>
-<script data-cfasync="false" src="https://czernik.org/22/75d4115c21a9dee4e2dae1b912a7fc6e"></script></div>
-<header><nav><a class="brand" href="/"><span>Viprow</span></a><a href="#">Boxing</a><a href="#">【entity-UFC¦canonical_name=UFC】</a><a href="#">【entity-NBA¦canonical_name=NBA】</a><a href="#">【entity-NFL¦canonical_name=NFL】</a><a href="#">【entity-NHL¦canonical_name=NHL】</a><a href="#">【entity-MLB¦canonical_name=MLB】</a><a href="#">Soccer</a><a href="#">【entity-WNBA¦canonical_name=NBA】</a><a href="#">【entity-F1¦canonical_name=F1】</a><a href="#">【entity-WWE¦canonical_name=WWE】</a><a href="#">NCAAB</a><a href="#">NCAAF</a></nav></header>
+<div class="ad-side left"><script>atOptions={'key':'75d4115c21a9dee4e2dae1b912a7fc6e','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://czernik.org/22/75d4115c21a9dee4e2dae1b912a7fc6e"></script></div>
+<div class="ad-side right"><script>atOptions={'key':'75d4115c21a9dee4e2dae1b912a7fc6e','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync="false" src="https://czernik.org/22/75d4115c21a9dee4e2dae1b912a7fc6e"></script></div>
+<header><nav><a class="brand" href="/"><span>Viprow</span></a><a href="#">Boxing</a><a href="#">&#85;&#70;&#67;</a><a href="#">&#78;&#66;&#65;</a><a href="#">&#78;&#70;&#76;</a><a href="#">&#78;&#72;&#76;</a><a href="#">&#77;&#76;&#66;</a><a href="#">&#77;&#77;&#65;</a><a href="#">&#70;&#49;</a><a href="#">Soccer</a></nav></header>
 <main><div class="wrap">
-<div class="hero"><h1>Every Live Game Free on <span>Viprow</span>, <span>VipBox</span>, <span>HesGoal</span> and <span>OvoGoal</span></h1>
-<p>One board, every sport, real teams and real start times. Open your category, find your game, press Watch. That is all it takes.</p></div>
-<div class="ad-top"><script>
-atOptions = { 'key' : '358b5105352416d56d1740e962816b4f', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };
-</script>
-<script data-cfasync="false" src="https://czernik.org/22/358b5105352416d56d1740e962816b4f"></script></div>
+<div class="hero"><h1>Free Live Games Today on <span>Viprow</span>, <span>VipBox</span>, <span>HesGoal</span> and <span>OvoGoal</span></h1>
+<p>Choose a sport, check the start time on the card and tap Watch. Viprow, VipBox, HesGoal and OvoGoal keep every game in one tidy place.</p></div>
+<div class="ad-top"><script>atOptions={'key':'358b5105352416d56d1740e962816b4f','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://czernik.org/22/358b5105352416d56d1740e962816b4f"></script></div>
 <section id="leagues"></section>
 <article>
-<h2>Viprow Lines Up the Full Schedule in Order</h2><p>Games are sorted by start time inside every category, so the next match is never buried. Early fixtures come first and the late ones follow below them.</p>
-<h2>VipBox Marks Live Games So You Spot Them Fast</h2><p>A red LIVE badge means the action has started. An UPCOMING badge means the start time on the card is when you should come back.</p>
-<h2>HesGoal Keeps Fight Nights in Card Order</h2><p>Boxing and 【entity-UFC¦canonical_name=UFC】 bouts stay in the order they happen, from the opening fight to the main event, with names and times on each card.</p>
-<h2>OvoGoal Tracks the Basketball Season Nightly</h2><p>Every tip-off is listed with both team badges, so regular season games and playoff nights are easy to find at a glance.</p>
-<h2>Viprow Makes Hockey Start Times Clear</h2><p>Puck drop times sit beside both teams on every card. No guessing, no old schedule copied from yesterday.</p>
-<h2>VipBox Puts Soccer Leagues on One Page</h2><p>League name, both sides and kick-off time share one card. Open the soccer section and pick your match in seconds.</p>
-<h2>HesGoal Is Set for Football Sundays</h2><p>College games on Saturday and pro games on Sunday each have their own section, so weekend football never gets mixed up.</p>
-<h2>OvoGoal Covers Race Weekends and Wrestling Nights</h2><p>Qualifying, race day and weekly wrestling shows all appear with their start times, right beside the bigger sports.</p>
-<h2>Viprow Works Smoothly on Any Phone</h2><p>Cards stay wide, team names stay readable and the gold Watch button sits where your thumb lands. On a computer the board simply spreads out.</p>
-<h2>VipBox Asks for No Account and No Payment</h2><p>There is no sign-up form, no card and no trial. Arrive, choose a game and start watching.</p>
-<h2>HesGoal Refreshes the Board Every Day</h2><p>Finished games leave and today's fixtures take their place. Bookmark the page and each visit opens on the new day.</p>
-<h2>OvoGoal Answers the Questions Fans Ask</h2>
-<div class="faq-item"><button class="faq-q">Why does my game say UPCOMING?</button><div class="faq-a"><p>It has not started yet. Return at the time shown on the card and press Watch.</p></div></div>
-<div class="faq-item"><button class="faq-q">What if the stream does not start?</button><div class="faq-a"><p>Go back to the board and press Watch again. Most streams start on the second try.</p></div></div>
-<div class="faq-item"><button class="faq-q">Is watching free on mobile?</button><div class="faq-a"><p>Yes, the board and the stream page both work on phone and computer.</p></div></div>
+<h2>Viprow Lines Up Every Game for Today</h2>
+<p>Early starts and late finishes are separated by sport. Both team names, badges and the exact time appear before you open anything.</p>
+<p>No account is needed. Open the category you want and the Watch button does the rest.</p>
+<h2>VipBox Marks the Games Already Running</h2>
+<p>A red LIVE badge means play is under way. UPCOMING means the clock has not started yet, so you can plan around the time shown.</p>
+<p>Refresh close to start time to see the newest status.</p>
+<h2>HesGoal Keeps Fight Night in Order</h2>
+<p>Undercard fights come first and the main event stays at the end. Fighter names and times are clear on each card.</p>
+<h2>OvoGoal Tracks Basketball All Season</h2>
+<p>Regular season games and playoff nights stay under one heading. Badges help you find your team in seconds.</p>
+<h2>Viprow Sorts Hockey by Puck Drop</h2>
+<p>The soonest hockey game sits first. Later starts follow in time order, so nothing gets buried.</p>
+<h2>VipBox Handles a Packed Weekend</h2>
+<p>When Saturday fills up, each sport still has its own section. You read only the list you came for.</p>
+<h2>HesGoal Groups Soccer Matches Clearly</h2>
+<p>League, teams and kickoff time share one card. Open soccer and pick your match without scrolling through other sports.</p>
+<h2>OvoGoal Covers Every Race Session</h2>
+<p>Qualifying and race day have separate cards with separate times. Join the session you want, when you want.</p>
+<h2>Viprow Works Smoothly on Mobile</h2>
+<p>Cards stay readable on a small screen and the Watch button is easy to tap. On desktop the board opens wider.</p>
+<h2>VipBox Asks for No Signup</h2>
+<p>No password, no card and no payment. Arrive on the page and choose a game.</p>
+<h2>HesGoal Refreshes the Board Daily</h2>
+<p>Finished games drop off and the new day takes over. Bookmark the page for a fresh list each visit.</p>
+<h2>OvoGoal Answers Quick Questions</h2>
+<div class="faq-item"><button class="faq-q">What if the time looks different?</button><div class="faq-a"><p>Times come from the schedule feed. Refresh shortly before start for the latest update.</p></div></div>
+<div class="faq-item"><button class="faq-q">What if the stream stays black?</button><div class="faq-a"><p>Return to the board and press Watch again. Most streams open on the second attempt.</p></div></div>
+<div class="faq-item"><button class="faq-q">Where did yesterday's games go?</button><div class="faq-a"><p>Completed games are cleared so the board stays focused on today.</p></div></div>
 </article></div></main>
 <footer><a href="/">Viprow Home</a><a href="#">Viprow</a><a href="#">VipBox</a><a href="#">HesGoal</a><a href="#">OvoGoal</a><br>&copy; 2026 viprow.guru - Viprow | VipBox | HesGoal | OvoGoal</footer>
-<div class="ad-bottom"><script>
-atOptions = { 'key' : '358b5105352416d56d1740e962816b4f', 'format' : 'iframe', 'height' : 90, 'width' : 728, 'params' : {} };
-</script>
-<script data-cfasync="false" src="https://czernik.org/22/358b5105352416d56d1740e962816b4f"></script></div>
-<script data-cfasync="false" src="https://capitalhospitals.org/1/a8f2cae956ee971543caf03beefbde1b"></script>
+<div class="ad-bottom"><script>atOptions={'key':'358b5105352416d56d1740e962816b4f','format':'iframe','height':90,'width':728,'params':{}};</script><script data-cfasync="false" src="https://czernik.org/22/358b5105352416d56d1740e962816b4f"></script></div>
+<script data-cfasync="false" src="https://capitalhospitals.org/1/456dad559caa44709c23cdd9cc4d0530"></script>
 <script>
 const API_URL="https://flyembed-panel.pages.dev/flyembed/matches";
-const LEAGUES=[["boxing","Boxing Streams"],["mma","UFC Streams"],["nba","NBA Streams"],["nfl","【entity-NFL¦canonical_name=NFL】 Streams"],["【entity-nhl¦canonical_name=NHL】","【entity-NHL¦canonical_name=NHL】 Streams"],["【entity-mlb¦canonical_name=MLB】","【entity-MLB¦canonical_name=MLB】 Streams"],["soccer","Soccer Streams"],["【entity-wnba¦canonical_name=NBA】","【entity-WNBA¦canonical_name=NBA】 Streams"],["【entity-f1¦canonical_name=F1】","【entity-F1¦canonical_name=F1】 Streams"],["【entity-wwe¦canonical_name=WWE】","【entity-WWE¦canonical_name=WWE】 Streams"],["ncaab","NCAAB Streams"],["ncaaf","NCAAF Streams"]];
-const RULES=[["【entity-f1¦canonical_name=F1】",["formula 1","【entity-f1¦canonical_name=F1】"]],["【entity-wwe¦canonical_name=WWE】",["【entity-wwe¦canonical_name=WWE】","wrestling"]],["boxing",["boxing"]],["mma",["mma","ufc","fight"]],["ncaaf",["ncaaf"]],["ncaab",["ncaab"]],["wnba",["wnba"]],["nba",["nba"]],["nhl",["nhl"]],["mlb",["mlb"]],["nfl",["nfl"]],["soccer",["soccer","football","premier league","la liga","league","cup"]]];
+const LEAGUES=[["boxing","Boxing Streams"],["mma","\u0055\u0046\u0043 Streams"],["\u006e\u0062\u0061","\u004E\u0042\u0041 Streams"],["\u006e\u0066\u006c","\u004E\u0046\u004C Streams"],["\u006e\u0068\u006c","\u004E\u0048\u004C Streams"],["\u006d\u006c\u0062","\u004D\u004C\u0042 Streams"],["soccer","Soccer Streams"],["\u0077\u006e\u0062\u0061","\u0057\u004E\u0042\u0041 Streams"],["\u0066\u0031","\u0046\u0031 Streams"],["\u0077\u0077\u0065","\u0057\u0057\u0045 Streams"],["ncaab","\u004E\u0043\u0041\u0041\u0042 Streams"],["ncaaf","\u004E\u0043\u0041\u0041\u0046 Streams"]];
+const RULES=[["\u0066\u0031",["formula 1","\u0066\u0031","grand prix"]],["\u0077\u0077\u0065",["\u0077\u0077\u0065","wrestling"]],["boxing",["boxing"]],["mma",["mma","\u0075\u0066\u0063","fight"]],["ncaaf",["ncaaf"]],["ncaab",["ncaab"]],["\u0077\u006e\u0062\u0061",["\u0077\u006e\u0062\u0061"]],["\u006e\u0062\u0061",["\u006e\u0062\u0061"]],["\u006e\u0068\u006c",["\u006e\u0068\u006c"]],["\u006d\u006c\u0062",["\u006d\u006c\u0062"]],["\u006e\u0066\u006c",["\u006e\u0066\u006c"]],["soccer",["soccer","football","premier league","la liga","league","cup"]]];
 const detect=m=>{const h=((m.league||"")+" "+(m.leagueLogo||"")).toLowerCase();for(const[id,k]of RULES)if(k.some(x=>h.includes(x)))return id;return"soccer"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const val=(m,k)=>{for(const x of k)if(m[x])return m[x];return""};
@@ -86,16 +86,6 @@ const load=fetch(API_URL).then(r=>r.json()).then(d=>{const a=Array.isArray(d)?d:
 function render(b,ms,id){b.innerHTML=ms.length?ms.map(m=>{const t=((m.date||"")+(m.time?" - "+m.time:""))||"TBD";const u="watch.html?url="+encodeURIComponent(m._u||"")+"&home="+encodeURIComponent(m._h)+"&away="+encodeURIComponent(m._a)+"&league="+encodeURIComponent(m.league||id)+"&time="+encodeURIComponent(t)+"&live="+(m._live?1:0);return '<div class="match"><div class="m-top"><span class="m-league">'+esc(m.league||id)+'</span><span class="m-status '+(m._live?"live":"up")+'">'+(m._live?"LIVE":"UPCOMING")+'</span></div><div class="m-body"><div class="team">'+(m._hl?'<img src="'+esc(m._hl)+'">':"")+'<span>'+esc(m._h)+'</span></div><span class="vs">VS</span><div class="team away">'+(m._al?'<img src="'+esc(m._al)+'">':"")+'<span>'+esc(m._a)+'</span></div></div><div class="m-foot"><span class="m-time">'+esc(t)+'</span><button class="watch" onclick="window.open(\''+u+'\',\'_blank\')">Watch</button></div></div>'}).join(""):'<div>No games right now.</div>'}
 document.querySelectorAll(".faq-q").forEach(b=>b.onclick=()=>b.parentElement.classList.toggle("open"));
 </script>
-<!-- Histats.com START (aync)-->
-<script type="text/javascript">var _Hasync= _Hasync|| [];
-_Hasync.push(['Histats.start', '1,5069921,4,0,0,0,00010000']);
-_Hasync.push(['Histats.fasi', '1']);
-_Hasync.push(['Histats.track_hits', '']);
-(function() {
-var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
-hs.src = ('//s10.histats.com/js15_as.js');
-(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
-})();</script>
-<noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?5069921&101" alt="free website hit counter" border="0"></a></noscript>
-<!-- Histats.com END -->
+<script type="text/javascript">var _Hasync=_Hasync||[];_Hasync.push(['Histats.start','1,5069926,4,0,0,0,00010000']);_Hasync.push(['Histats.fasi','1']);_Hasync.push(['Histats.track_hits','']);(function(){var hs=document.createElement('script');hs.type='text/javascript';hs.async=true;hs.src='//s10.histats.com/js15_as.js';(document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(hs);})();</script>
+<noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?5069926&101" alt="free stats" border="0"></a></noscript>
 </body></html>
